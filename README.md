@@ -48,7 +48,7 @@ This GitHub brings together my academic research, quantitative finance coursewor
 - **[Humanitas AI Center – Commercialization & Growth Strategy](https://github.com/camillasantopietro/humanitas-ai-commercialization-strategy)**  
   Strategic growth and financial sustainability plan developed at Bocconi University, covering healthcare AI commercialization, competitive benchmarking, subscription and licensing revenue models, development cost estimates, funding opportunities, and industrial partnerships.
 
-  ### Independent Projects & Ongoing Research
+### Independent Projects & Ongoing Research
 
 - LBO & Investment Returns Modelling
 - Monte Carlo Startup Valuation & VC Returns
