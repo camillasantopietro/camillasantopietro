@@ -20,7 +20,7 @@ I'm especially interested in startups working on everything from clean energy an
 
 ## Research & Projects
 
-This GitHub brings together my academic research, quantitative finance coursework, and independent projects covering financial modelling, econometrics, investment analysis, and artificial intelligence.
+This GitHub brings together my academic research, quantitative finance coursework, and independent projects covering financial modelling, econometrics, investment analysis, technology commercialization, and artificial intelligence.
 
 ### Corporate Finance & Valuation
 
@@ -43,7 +43,12 @@ This GitHub brings together my academic research, quantitative finance coursewor
 - **[AI, Law & Explainability Research](https://github.com/camillasantopietro/ai-law-explainability-research)**  
   Academic research on explainable AI, predictive justice, neurosymbolic reasoning, model interpretability, and human oversight in high-stakes decision-making.
 
-### Independent Projects & Ongoing Research
+### Commercialization & Growth Strategy
+
+- **[Humanitas AI Center – Commercialization & Growth Strategy](https://github.com/camillasantopietro/humanitas-ai-commercialization-strategy)**  
+  Strategic growth and financial sustainability plan developed at Bocconi University, covering healthcare AI commercialization, competitive benchmarking, subscription and licensing revenue models, development cost estimates, funding opportunities, and industrial partnerships.
+
+  ### Independent Projects & Ongoing Research
 
 - LBO & Investment Returns Modelling
 - Monte Carlo Startup Valuation & VC Returns
